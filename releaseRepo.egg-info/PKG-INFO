@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: releaseRepo
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/Dav09z10/releaseRepo
+Author: David Hernandez
+Author-email: dbraher@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
